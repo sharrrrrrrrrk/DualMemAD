@@ -1,0 +1,7 @@
+torch>=2.2
+numpy
+scipy
+ftfy
+regex
+Pillow>=9.1
+scikit-learn
