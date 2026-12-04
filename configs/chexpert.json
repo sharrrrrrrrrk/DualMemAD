@@ -1,0 +1,27 @@
+{
+  "dataset": "chexpert",
+  "data_root": "data/chexpert",
+  "output_dir": "outputs",
+  "medical": true,
+  "pixel_metrics": false,
+  "shot": 4,
+  "support_seed": 42,
+  "seeds": [0, 1, 2],
+  "weights": {
+    "dinov2": "weights/dinov2_vitb14_reg4_pretrain.pth",
+    "reconstruction": "weights/reconstruction.pth",
+    "clip": "weights/ViT-L-14.pt",
+    "clip_torchscript": true
+  },
+  "model": {
+    "context_length": 8,
+    "num_queries": 8,
+    "momentum": 0.9,
+    "temperature": 0.07
+  },
+  "training": {
+    "epochs": 15,
+    "learning_rate": 0.001,
+    "weight_decay": 0.01
+  }
+}
